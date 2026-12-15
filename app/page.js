@@ -8,24 +8,29 @@ export default function Home() {
     <div className="font-sans">
       <Section>
         <div className="text-2xl font-mono">Newton Schneider</div>
+        <div className="text-neutral-500 dark:text-neutral-400">Desenvolvedor Full-Stack · Next.js</div>
       </Section>
       <Section>
         <div className="font-mono mb-2">Sobre</div>
         <div className="text-neutral-500 dark:text-neutral-400">
-          <p>Desenvolvedor Full-Stack com mais de 6 anos de experiência no desenvolvimento de e-commerces e aplicações web.</p>
-          <p>Atualmente focado em desenvolvimento moderno com Next.js.</p>
+          <p className="max-w-3xl text-balance">
+            Desenvolvedor Full Stack. Gosto de entender como as coisas funcionam, simplificar problemas complexos e construir produtos
+            digitais que realmente façam sentido para quem utiliza. Há mais de 6 anos desenvolvo e-commerces e aplicações web, hoje com foco
+            em Next.js.
+          </p>
         </div>
       </Section>
       <Section>
-        <div className="font-mono mb-2.5">Tecnologias</div>
+        <div className="font-mono mb-2">Tecnologias</div>
         <div className="flex flex-wrap gap-3">
+          <Tech>Next.js</Tech>
+          <Tech>JavaScript</Tech>
+          <Tech>React</Tech>
+          <Tech>Node.js</Tech>
           <Tech>HTML</Tech>
           <Tech>CSS</Tech>
-          <Tech>JavaScript</Tech>
           <Tech>PHP</Tech>
-          <Tech>Node.js</Tech>
-          <Tech>React</Tech>
-          <Tech>Next.js</Tech>
+          
           <Tech>Tailwind CSS</Tech>
         </div>
       </Section>
@@ -54,7 +59,7 @@ export default function Home() {
         </div>
       </Section>
       <Section>
-        <Footer/>
+        <Footer />
       </Section>
     </div>
   );

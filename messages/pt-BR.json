@@ -1,0 +1,29 @@
+{
+  "Home": {
+    "occupation": "Desenvolvedor Full-Stack · Next.js",
+     "about": {
+      "title": "Sobre",
+      "description": "Desenvolvedor Full Stack. Gosto de entender como as coisas funcionam, simplificar problemas complexos e construir produtos digitais que realmente façam sentido para quem utiliza. Há mais de 6 anos desenvolvo e-commerces e aplicações web, hoje com foco em Next.js."
+    },
+    "technologies": "Tecnologias",
+    "projects": {
+      "title": "Projetos",
+      "items": {
+        "kood_commerce": {
+          "title": "Kood Commerce",
+          "description": "Plataforma de e-commerce headless e composable."
+        }
+      }
+    },
+    "language": "Idioma",
+    "theme": "Tema",
+    "contact": {
+      "title": "Contato",
+      "description": "Quer conversar sobre uma vaga ou projeto? Entre em contato por qualquer um destes canais."
+    }
+  },
+  "Metadata": {
+    "title": "Newton Schneider",
+    "description": "Desenvolvedor Full-Stack"
+  }
+}

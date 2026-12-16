@@ -3,16 +3,23 @@ import Tech from "@ui/Tech";
 import ContactLine from "@ui/ContactLine";
 import Footer from "@ui/Footer";
 import { useTranslations } from "next-intl";
+import Header from "@ui/Header";
+import Cross from "@ui/Cross";
 
 export default function Home() {
   const t = useTranslations("Home");
 
   return (
-    <div className="font-sans">
-      <Section>
+    <div className="font-sans md:flex-1 flex flex-col">
+      <div className="flex flex-col h-3 md:h-auto md:flex-1">
+        <div className="relative flex-1 mx-3 border-l border-r border-dashed border-neutral-300 dark:border-neutral-900 md:max-w-7xl md:mx-auto md:w-full">
+          <Cross className="left-[-0.5px] bottom-[-0.5px] -translate-x-1/2 translate-y-1/2" />
+        </div>
+      </div>
+      <Header>
         <div className="text-2xl font-mono">Newton Schneider</div>
         <div className="text-neutral-600 dark:text-neutral-400">{t("occupation")}</div>
-      </Section>
+      </Header>
       <Section>
         <div className="font-mono mb-2">{t("about.title")}</div>
         <div className="text-neutral-600 dark:text-neutral-400">
@@ -59,6 +66,11 @@ export default function Home() {
       <Section>
         <Footer />
       </Section>
+      <div className="flex flex-col h-3 md:h-auto md:flex-1">
+        <div className="relative flex-1 mx-3 border-l border-r border-dashed border-neutral-300 dark:border-neutral-900 md:max-w-7xl md:mx-auto md:w-full">
+          <Cross className="right-[-0.5px] top-[-0.5px] translate-x-1/2 -translate-y-1/2" />
+        </div>
+      </div>
     </div>
   );
 }

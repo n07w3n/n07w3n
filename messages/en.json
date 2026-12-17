@@ -1,29 +1,31 @@
 {
   "Home": {
-    "occupation": "Full-Stack Developer · Next.js",
+    "occupation": "Full Stack Developer · Next.js",
     "about": {
       "title": "About",
-      "description": "Full-Stack Developer. I enjoy understanding how things work, simplifying complex problems, and building digital products that truly make sense to their users. I’ve been developing e-commerce sites and web applications for over 6 years, and today I focus on Next.js."
+      "description": "I enjoy understanding how things work, simplifying complex problems, and building digital products that truly make sense for their users. I’ve been developing e-commerce sites and web applications for over 6 years, and today I focus on Next.js."
     },
     "technologies": "Technologies",
-    "projects": {
-      "title": "Projects",
-      "items": {
-        "kood_commerce": {
-          "title": "Kood Commerce",
-          "description": "Headless and composable e-commerce platform."
+    "experience": {
+      "title": "Experience",
+      "items": [
+        {
+          "title": "Bruc Internet",
+          "role": "Mid-Level Full Stack Developer",
+          "period": "2019 – 2025",
+          "description": "Developed and supported websites and an e-commerce platform used by over 40 companies, while also working on automation and CI/CD and mentoring other developers."
         }
-      }
+      ]
     },
     "language": "Language",
     "theme": "Theme",
     "contact": {
       "title": "Contact",
-      "description": "Wanna talk about a job or a project? Please get in touch via any of these channels."
+      "description": "Want to talk about a job opportunity or a project? Get in touch through any of these channels."
     }
   },
   "Metadata": {
     "title": "Newton Schneider",
-    "description": "Full-Stack Developer"
+    "description": "Full Stack Developer"
   }
 }

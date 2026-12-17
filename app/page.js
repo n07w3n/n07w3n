@@ -40,10 +40,17 @@ export default function Home() {
         </div>
       </Section>
       <Section>
-        <div className="font-mono mb-2">{t("projects.title")}</div>
-        <div className="text-neutral-600 dark:text-neutral-400">
-          <div>{t("projects.items.kood_commerce.title")}</div>
-          <div>{t("projects.items.kood_commerce.description")}</div>
+        <div className="font-mono mb-2">{t("experience.title")}</div>
+        <div className="flex flex-col gap-3 text-neutral-600 dark:text-neutral-400">
+          {t.raw("experience.items").map((item) => (
+            <div key={item.title}>
+              <div class="text-neutral-700 dark:text-neutral-300">{item.title}</div>
+              <div className="text-sm mb-2">
+                {item.role} · {item.period}
+              </div>
+              <p className="max-w-3xl text-balance">{item.description}</p>
+            </div>
+          ))}
         </div>
       </Section>
       <Section>

@@ -44,7 +44,7 @@ export default function Home() {
         <div className="flex flex-col gap-3 text-neutral-600 dark:text-neutral-400">
           {t.raw("experience.items").map((item) => (
             <div key={item.title}>
-              <div class="text-neutral-700 dark:text-neutral-300">{item.title}</div>
+              <div className="text-neutral-700 dark:text-neutral-300">{item.title}</div>
               <div className="text-sm mb-2">
                 {item.role} · {item.period}
               </div>

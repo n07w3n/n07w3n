@@ -32,9 +32,11 @@ export default async function RootLayout({ children }) {
         <script
           dangerouslySetInnerHTML={{
             __html: `
-            if (localStorage.theme === "dark" || (!localStorage.theme && matchMedia("(prefers-color-scheme: dark)").matches)) {
-              document.documentElement.classList.add("dark")
-            }
+            try {
+              if (localStorage.theme === "dark" || (!localStorage.theme && matchMedia("(prefers-color-scheme: dark)").matches)) {
+                document.documentElement.classList.add("dark");
+              }
+            } catch {}
             `,
           }}
         />

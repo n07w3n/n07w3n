@@ -1,6 +1,8 @@
 {
+  "Header": {
+    "occupation": "Desenvolvedor Full Stack · Next.js"
+  },
   "Home": {
-    "occupation": "Desenvolvedor Full Stack · Next.js",
     "about": {
       "title": "Sobre",
       "description": "Gosto de entender como as coisas funcionam, simplificar problemas complexos e construir produtos digitais que realmente façam sentido para quem utiliza. Há mais de 6 anos desenvolvo e-commerces e aplicações web, hoje com foco em Next.js."
@@ -12,20 +14,21 @@
         {
           "title": "Bruc Internet",
           "role": "Desenvolvedor Full Stack Pleno",
-          "period": "2019 – 2025",
+          "period": "2019–2025",
           "description": "Desenvolvimento e suporte de sites e de uma plataforma de e-commerce usada por mais de 40 empresas, além de automações, CI/CD e apoio a outros desenvolvedores."
         }
       ]
     },
-    "language": "Idioma",
-    "theme": "Tema",
     "contact": {
       "title": "Contato",
       "description": "Quer conversar sobre uma vaga ou projeto? Entre em contato por qualquer um destes canais."
     }
   },
+  "Footer": {
+    "language": "Idioma",
+    "theme": "Tema"
+  },
   "Metadata": {
-    "title": "Newton Schneider",
     "description": "Desenvolvedor Full Stack"
   }
 }

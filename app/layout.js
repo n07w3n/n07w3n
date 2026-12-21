@@ -1,7 +1,7 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { NextIntlClientProvider } from "next-intl";
-import { getLocale, getTranslations } from "next-intl/server";
+import { getTranslations, getLocale } from "next-intl/server";
 export const instant = false;
 
 const geistSans = Geist({
@@ -18,13 +18,14 @@ export async function generateMetadata() {
   const t = await getTranslations("Metadata");
 
   return {
-    title: t("title"),
+    title: "Newton Schneider",
     description: t("description"),
   };
 }
 
-export default async function RootLayout({ children }) {
-  const locale = await getLocale();
+
+export default function RootLayout({ children }) {
+  const locale = getLocale();
 
   return (
     <html lang={locale} className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`} suppressHydrationWarning>
@@ -32,16 +33,14 @@ export default async function RootLayout({ children }) {
         <script
           dangerouslySetInnerHTML={{
             __html: `
-            try {
               if (localStorage.theme === "dark" || (!localStorage.theme && matchMedia("(prefers-color-scheme: dark)").matches)) {
                 document.documentElement.classList.add("dark");
               }
-            } catch {}
             `,
           }}
         />
       </head>
-      <body className="min-h-full flex flex-col">
+      <body className="bg-background text-foreground font-sans min-h-full flex flex-col">
         <NextIntlClientProvider>{children}</NextIntlClientProvider>
       </body>
     </html>

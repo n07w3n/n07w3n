@@ -24,8 +24,8 @@ export async function generateMetadata() {
 }
 
 
-export default function RootLayout({ children }) {
-  const locale = getLocale();
+export default async function RootLayout({ children }) {
+  const locale = await getLocale();
 
   return (
     <html lang={locale} className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`} suppressHydrationWarning>
